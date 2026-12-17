@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrainByte Quiz</title>
+
+        <link rel="icon" type="image/png" href="images/mascot-05-smooth.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Brain<span>Byte</span></h2>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="quiz-box" id="quizBox">
+
+            <div class="quiz-header">
+                <h1>Solar System Quiz</h1>
+                <p>Test your knowledge of the planets</p>
+            </div>
+
+            <div class="quiz-info">
+                <p id="questionCount">Question 1 of 10</p>
+                <p id="scoreText">Score: 0</p>
+            </div>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <h2 id="questionText">Question will appear here</h2>
+
+            <div id="answerOptions" class="answer-options"></div>
+
+            <p id="feedback"></p>
+
+            <button id="nextButton" disabled>Next Question</button>
+
+        </div>
+
+        <div class="result-box" id="resultBox">
+
+            <h1>Quiz Completed!</h1>
+
+            <p>Your Final Score</p>
+
+            <h2 id="finalScore">0 / 10</h2>
+
+            <p id="resultMessage"></p>
+
+            <button id="restartButton">Play Again</button>
+
+            <a href="index.html" class="home-btn">Back to Home</a>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>BrainByte | Learn and Test Your Knowledge</p>
+    </footer>
+
+    <script src="quiz.js"></script>
+
+</body>
+</html>
